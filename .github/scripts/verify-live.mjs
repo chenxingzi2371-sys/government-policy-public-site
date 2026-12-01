@@ -49,7 +49,7 @@ try{
   await page.locator('#level').selectOption('all');
   const all=data.announcements.filter(n=>n.public_date>=earliest&&n.public_date<=today);
   for(const n of all){const anchors=await page.locator('a.item-name').filter({hasText:n.title}).all();const matches=[];for(const a of anchors){if(await a.getAttribute('href')===n.url)matches.push(a);}assert.equal(matches.length,1);assert.equal(await matches[0].innerText(),n.title);assert.equal(await matches[0].getAttribute('target'),'_blank');assert.ok(new URL(n.url).hostname.endsWith('.gov.cn'));}
-  assert.equal(await page.locator('.undated-name').count(),(data.undated_announcements||[]).length);
+  assert.equal(await page.locator('.undated-name').count(),query(data,{retention_day:today,start:today,end:today}).undated.length);
   assert.deepEqual(await page.locator('#type option').evaluateAll(es=>es.map(e=>e.value)),['all','project','policy']);
   const expectedColumns=new Map(data.sources.map(s=>[s.url,s.name]));
   const columnLinks=await page.locator('a.column-link').all();if(strictCatalogue){assert.deepEqual(new Set(await page.locator('a.column-link').evaluateAll(es=>es.map(e=>e.getAttribute('href')))),new Set(data.sources.map(s=>s.url)));
