@@ -28,6 +28,11 @@ jobs:
             cp index.html style.css app.js search.mjs .nojekyll _site/previews/catalogue/
             cp data/public.json data/status.json _site/previews/catalogue/data/
           fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate packaged app and verifier module contract before publication
+        run: node .github/scripts/search-contract.mjs _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         id: package

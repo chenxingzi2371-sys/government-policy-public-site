@@ -14,5 +14,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/search.test.mjs tests/undated-lifecycle.test.mjs
+      - run: node --test tests/search.test.mjs tests/undated-lifecycle.test.mjs tests/search-contract.test.mjs
       - run: python tests/test_pages_readiness.py
+      - run: node .github/scripts/search-contract.mjs .
