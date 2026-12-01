@@ -2,7 +2,8 @@
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-const {query,openArchive,withinRetention}=await import(new URL(process.env.SITE_SEARCH_MODULE||'../../search.mjs',import.meta.url));
+import {loadSearchContract} from './search-contract.mjs';
+const {query,openArchive,withinRetention}=await loadSearchContract(new URL(process.env.SITE_SEARCH_MODULE||'../../search.mjs',import.meta.url));
 // Archived previews retain their original statistics contract.
 function statisticsFields(stats){return [['s-sites',Object.hasOwn(stats,'not_found')?'configured':'checked'],['s-updated','updated'],['s-empty',Object.hasOwn(stats,'not_found')?'not_found':'empty']];}
 const base=process.env.SITE_URL;
