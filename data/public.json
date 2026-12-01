@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_success_at": "2026-11-24T18:39:37.085338+08:00",
+  "last_success_at": "2026-11-30T10:39:15Z",
   "sources": [
     {
       "id": "002b2af001bb606f7d29",
@@ -18,6 +18,11 @@
         "market"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -72,6 +77,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -124,6 +134,11 @@
         "industry"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -191,6 +206,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -244,6 +264,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -281,6 +306,11 @@
         "environment"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -320,6 +350,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -357,6 +392,11 @@
         "environment"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -411,6 +451,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -448,6 +493,11 @@
         "science"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -502,6 +552,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -540,6 +595,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -577,6 +637,11 @@
         "industry"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -631,6 +696,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -669,6 +739,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -706,6 +781,11 @@
         "science"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -760,6 +840,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -813,6 +898,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -865,6 +955,11 @@
         "emergency"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -932,6 +1027,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -985,6 +1085,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -1022,6 +1127,11 @@
         "industry"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -1076,6 +1186,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -1128,6 +1243,11 @@
         "market"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -1186,6 +1306,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -1238,6 +1363,11 @@
         "hr"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -1292,6 +1422,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -1345,6 +1480,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -1397,6 +1537,11 @@
         "emergency"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -1483,6 +1628,11 @@
         "science"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -1633,6 +1783,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -1671,6 +1826,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -1708,6 +1868,11 @@
         "emergency"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -1762,6 +1927,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -1799,6 +1969,11 @@
         "hr"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -1853,6 +2028,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -1902,6 +2082,11 @@
         "general"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -2004,6 +2189,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2041,6 +2231,11 @@
         "emergency"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -2095,6 +2290,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2133,6 +2333,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2170,6 +2375,11 @@
         "science"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -2224,6 +2434,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2277,6 +2492,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2314,6 +2534,11 @@
         "industry"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -2429,6 +2654,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2482,6 +2712,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2534,6 +2769,11 @@
         "market"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -2601,6 +2841,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2654,6 +2899,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2692,6 +2942,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2729,6 +2984,11 @@
         "science"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -2796,6 +3056,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2848,6 +3113,11 @@
         "market"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -2902,6 +3172,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -2939,6 +3214,11 @@
         "emergency"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -2993,6 +3273,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3046,6 +3331,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3083,6 +3373,11 @@
         "emergency"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -3137,6 +3432,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3186,6 +3486,11 @@
         "general"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -3240,6 +3545,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3277,6 +3587,11 @@
         "emergency"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -3391,6 +3706,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3492,6 +3812,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3545,6 +3870,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3582,6 +3912,11 @@
         "environment"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -3621,6 +3956,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3658,6 +3998,11 @@
         "environment"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -3773,6 +4118,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3839,6 +4189,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3892,6 +4247,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3930,6 +4290,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -3967,6 +4332,11 @@
         "environment"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -4021,6 +4391,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -4074,6 +4449,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -4126,6 +4506,11 @@
         "environment"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -4276,6 +4661,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -4340,6 +4730,11 @@
         "general"
       ],
       "checks": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
         {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
@@ -4442,6 +4837,11 @@
       ],
       "checks": [
         {
+          "date": "2026-11-30",
+          "at": "2026-11-30T18:37:54.173154+08:00",
+          "status": "pending"
+        },
+        {
           "date": "2026-11-24",
           "at": "2026-11-24T18:39:37.085338+08:00",
           "status": "ok"
@@ -4481,6 +4881,183 @@
   ],
   "announcements": [
     {
+      "id": "c832da59740fb5563f10fdee",
+      "title": "关于参保职工中止缴纳社会保险费的通知（2026年11月）",
+      "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261130_6051956.html",
+      "publisher": "南京市人力资源和社会保障局",
+      "level": "nanjing",
+      "sector": "hr",
+      "type": "policy",
+      "public_date": "2026-11-30",
+      "public_at": "2026-11-30T16:07:00+08:00",
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "1b2328f41149b2bd4151"
+      ]
+    },
+    {
+      "id": "b4af174ac214491f0159050a",
+      "title": "关于2026年下半年计算机技术与软件专业技术资格（水平）考试成绩查询有关事项的通知",
+      "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261130_6051600.html",
+      "publisher": "南京市工业和信息化局",
+      "level": "nanjing",
+      "sector": "industry",
+      "type": "policy",
+      "public_date": "2026-11-30",
+      "public_at": "2026-11-30T10:49:00+08:00",
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "365bac12aafdce393845"
+      ]
+    },
+    {
+      "id": "408a721bc2b75ac568a5649b",
+      "title": "工业和信息化部等四部门关于印发《生物制造产业发展“十五五”规划》的通知",
+      "url": "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_fc51e1df6d2e40039e88e2f343f4a94e.html",
+      "publisher": "工业和信息化部",
+      "level": "national",
+      "sector": "industry",
+      "type": "policy",
+      "public_date": "2026-11-30",
+      "public_at": null,
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "69c0e4a886ccb259de41"
+      ]
+    },
+    {
+      "id": "9ff9f807e7ff663a603434b5",
+      "title": "中华人民共和国应急管理部公告（2026年第11号）：批准11项行业标准",
+      "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202611/t20261130_741166.shtml",
+      "publisher": "应急管理部",
+      "level": "national",
+      "sector": "emergency",
+      "type": "policy",
+      "public_date": "2026-11-30",
+      "public_at": null,
+      "issue_date": "2026-11-10",
+      "deadlines": [],
+      "source_ids": [
+        "614d92b4d0e1b29bb98d",
+        "ca805c797e0238c43647"
+      ]
+    },
+    {
+      "id": "b008bfd7e82e812b3dd25e11",
+      "title": "关于转发国家重点研发计划“关键基础件及制造工艺”重点专项2026年度公开竞争项目申报指南的通知",
+      "url": "https://kxjst.jiangsu.gov.cn/art/2026/11/27/art_82540_11866352.html",
+      "publisher": "江苏省科学技术厅",
+      "level": "jiangsu",
+      "sector": "science",
+      "type": "project",
+      "public_date": "2026-11-27",
+      "public_at": "2026-11-27T14:38:00+08:00",
+      "issue_date": "2026-11-25",
+      "deadlines": [],
+      "source_ids": [
+        "325da8aad20a24f6250f"
+      ]
+    },
+    {
+      "id": "775a468517db1b6975aac84a",
+      "title": "《道路机动车辆生产企业及产品》（第413批）、《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第九十二批）、《减免车辆购置税的新能源汽车车型目录》（第三十七批）",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_13e4be8097e549d7ac7991b3d15f6a3a.html",
+      "publisher": "工业和信息化部",
+      "level": "national",
+      "sector": "industry",
+      "type": "policy",
+      "public_date": "2026-11-27",
+      "public_at": "2026-11-27T10:11:47.097000+08:00",
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "58634829dc09ce60836a"
+      ]
+    },
+    {
+      "id": "9b1a1ba8ec346ed19efedae8",
+      "title": "@全市先进制造业企业，2026年度12月增值税加计抵减政策即将开始申报！",
+      "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261126_6049761.html",
+      "publisher": "南京市工业和信息化局",
+      "level": "nanjing",
+      "sector": "industry",
+      "type": "policy",
+      "public_date": "2026-11-26",
+      "public_at": "2026-11-26T16:01:00+08:00",
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "365bac12aafdce393845"
+      ]
+    },
+    {
+      "id": "b0e984b6eaac8199637bfacf",
+      "title": "关于征集江苏省“人工智能+生态环境”服务商的通知",
+      "url": "https://sthjt.jiangsu.gov.cn/art/2026/11/26/art_83843_11865922.html",
+      "publisher": "江苏省生态环境厅",
+      "level": "jiangsu",
+      "sector": "environment",
+      "type": "policy",
+      "public_date": "2026-11-26",
+      "public_at": "2026-11-26T15:58:00+08:00",
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "6e8093335e8023b48bb9"
+      ]
+    },
+    {
+      "id": "29b5b15975bbd257f5595d19",
+      "title": "南京市人力资源和社会保障局关于印发《南京市技能人才评价违纪违规行为处理办法》的通知",
+      "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261126_6049201.html",
+      "publisher": "南京市人力资源和社会保障局",
+      "level": "nanjing",
+      "sector": "hr",
+      "type": "policy",
+      "public_date": "2026-11-26",
+      "public_at": "2026-11-26T13:28:00+08:00",
+      "issue_date": "2026-07-16",
+      "deadlines": [],
+      "source_ids": [
+        "66c51eca8e699a9837f0"
+      ]
+    },
+    {
+      "id": "f56b55374ab6889564dc5724",
+      "title": "省林业局：《江苏省湿地名录管理办法》政策解读",
+      "url": "https://www.jiangsu.gov.cn/art/2026/11/25/art_32648_11865560.html",
+      "publisher": "江苏省林业局",
+      "level": "jiangsu",
+      "sector": "environment",
+      "type": "policy",
+      "public_date": "2026-11-25",
+      "public_at": "2026-11-25T17:19:00+08:00",
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "6999e96b417dd3ffb1bc"
+      ]
+    },
+    {
+      "id": "5d793ab8ed07916ba34d21ed",
+      "title": "关于《道路机动车辆生产企业及产品公告》（第414批）和《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第九十三批）拟发布内容的公示",
+      "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_ede2bf57fc5a444aa9204ee5bba10866.html",
+      "publisher": "工业和信息化部",
+      "level": "national",
+      "sector": "industry",
+      "type": "policy",
+      "public_date": "2026-11-25",
+      "public_at": null,
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "ddff72db3d686a883df7"
+      ]
+    },
+    {
       "id": "a27c90f529d468bd0d73abb9",
       "title": "关于做好具身智能机器人数据采集项目语料券申领工作的通知",
       "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261124_6047659.html",
@@ -4497,6 +5074,22 @@
       ]
     },
     {
+      "id": "065103690b4a0d9ffba22d5e",
+      "title": "关于印发《南京市美丽蓝天建设项目资金管理办法》的通知",
+      "url": "https://sthjj.nanjing.gov.cn/njshjbhj/202611/t20261126_6049096.html",
+      "publisher": "南京市生态环境局",
+      "level": "nanjing",
+      "sector": "environment",
+      "type": "policy",
+      "public_date": "2026-11-24",
+      "public_at": "2026-11-24T18:00:00+08:00",
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "e9a9aa3b6b02f02bc4fc"
+      ]
+    },
+    {
       "id": "9266a64100d0b5808e3cbbad",
       "title": "2026年度第二批江苏省地方计量技术规范报批文本公示",
       "url": "https://scjgj.jiangsu.gov.cn/art/2026/11/24/art_78963_11864097.html",
@@ -4510,6 +5103,22 @@
       "deadlines": [],
       "source_ids": [
         "e91a62880087a74c19b7"
+      ]
+    },
+    {
+      "id": "6cb5e217e22fa802366f9460",
+      "title": "工业和信息化部节能与综合利用司关于2026年度研究课题入选单位的公告",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_8e4a09bcc87b4fc29b7e5ccc4d6512d3.html",
+      "publisher": "工业和信息化部",
+      "level": "national",
+      "sector": "industry",
+      "type": "policy",
+      "public_date": "2026-11-24",
+      "public_at": "2026-11-24T11:00:16.254000+08:00",
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "58634829dc09ce60836a"
       ]
     },
     {
@@ -5176,8 +5785,7 @@
       "issue_date": null,
       "deadlines": [],
       "source_ids": [
-        "58634829dc09ce60836a",
-        "69c0e4a886ccb259de41"
+        "58634829dc09ce60836a"
       ]
     },
     {
@@ -5302,23 +5910,6 @@
       "deadlines": [],
       "source_ids": [
         "365bac12aafdce393845"
-      ]
-    },
-    {
-      "id": "2630c1a264b0aae86ec51943",
-      "title": "省人力资源社会保障厅 省财政厅关于2026年调整工伤保险有关待遇的通知",
-      "url": "https://jshrss.jiangsu.gov.cn/art/2026/11/6/art_77277_11855611.html",
-      "publisher": "江苏省人力资源和社会保障厅",
-      "level": "jiangsu",
-      "sector": "hr",
-      "type": "policy",
-      "public_date": "2026-11-06",
-      "public_at": null,
-      "issue_date": null,
-      "deadlines": [],
-      "source_ids": [
-        "c6eca3bdb48fed641e99",
-        "ca291662ff045794d60f"
       ]
     },
     {
@@ -5539,7 +6130,7 @@
       "sector": "science",
       "type": "project",
       "public_date": "2026-11-02",
-      "public_at": null,
+      "public_at": "2026-11-02T15:29:00+08:00",
       "issue_date": "2026-11-02",
       "deadlines": [],
       "source_ids": [
@@ -5753,6 +6344,22 @@
       "deadlines": [],
       "source_ids": [
         "365bac12aafdce393845"
+      ]
+    },
+    {
+      "id": "9a07318eb271002a1a2e84fd",
+      "title": "市政府办公厅关于印发《南京市“十五五”城镇住房发展规划》的通知",
+      "url": "https://www.nanjing.gov.cn/zdgk/202611/t20261124_6047291.html",
+      "publisher": "南京市人民政府办公厅",
+      "level": "nanjing",
+      "sector": "industry",
+      "type": "policy",
+      "public_date": "2026-10-27",
+      "public_at": null,
+      "issue_date": "2026-10-27",
+      "deadlines": [],
+      "source_ids": [
+        "c7c5b7afc813970684cf"
       ]
     },
     {
@@ -20050,12 +20657,198 @@
       ]
     }
   ],
-  "undated_announcements": [],
-  "collection_batch": {
-    "id": "d0c4775c56911485cecee51e3010118846970dadf690313a1ad5d29d01f78061",
-    "completed_at": "2026-11-24T18:39:37.085338+08:00"
-  },
+  "undated_announcements": [
+    {
+      "id": "6e1515598630d4a82a554747",
+      "title": "省人力资源社会保障厅 省财政厅关于2026年调整工伤保险有关待遇的通知",
+      "url": "https://jshrss.jiangsu.gov.cn/art/2026/11/6/art_77277_11855611.html",
+      "publisher": "江苏省人力资源和社会保障厅",
+      "level": "jiangsu",
+      "sector": "hr",
+      "type": "policy",
+      "public_date": null,
+      "public_at": null,
+      "issue_date": null,
+      "deadlines": [],
+      "source_ids": [
+        "c6eca3bdb48fed641e99",
+        "ca291662ff045794d60f"
+      ]
+    }
+  ],
+  "collection_batch": null,
   "announcement_reviews": {
+    "c832da59740fb5563f10fdee": {
+      "link": {
+        "status": "valid",
+        "checked_at": "2026-11-30T18:37:00.415241+08:00",
+        "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261130_6051956.html",
+        "http_status": 200,
+        "reason": "official_detail_title_matched",
+        "aliases": [
+          "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261130_6051956.html"
+        ],
+        "title_sha256": "26daba556eed5cd77305df027f98288718ff68b3ab3af70fedbe4da25779d72a"
+      },
+      "application": null
+    },
+    "b4af174ac214491f0159050a": {
+      "link": {
+        "status": "unverified",
+        "checked_at": null,
+        "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261130_6051600.html",
+        "http_status": null,
+        "reason": "not_checked",
+        "aliases": [
+          "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261130_6051600.html"
+        ],
+        "title_sha256": null
+      },
+      "application": null
+    },
+    "408a721bc2b75ac568a5649b": {
+      "link": {
+        "status": "unverified",
+        "checked_at": null,
+        "url": "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_fc51e1df6d2e40039e88e2f343f4a94e.html",
+        "http_status": null,
+        "reason": "not_checked",
+        "aliases": [
+          "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_fc51e1df6d2e40039e88e2f343f4a94e.html"
+        ],
+        "title_sha256": null
+      },
+      "application": null
+    },
+    "9ff9f807e7ff663a603434b5": {
+      "link": {
+        "status": "unverified",
+        "checked_at": null,
+        "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202611/t20261130_741166.shtml",
+        "http_status": null,
+        "reason": "not_checked",
+        "aliases": [
+          "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202611/t20261130_741166.shtml"
+        ],
+        "title_sha256": null
+      },
+      "application": null
+    },
+    "b008bfd7e82e812b3dd25e11": {
+      "link": {
+        "status": "valid",
+        "checked_at": "2026-11-30T18:33:02.478306+08:00",
+        "url": "https://kxjst.jiangsu.gov.cn/art/2026/11/27/art_82540_11866352.html",
+        "http_status": 200,
+        "reason": "official_detail_title_matched",
+        "aliases": [
+          "https://kxjst.jiangsu.gov.cn/art/2026/11/27/art_82540_11866352.html"
+        ],
+        "title_sha256": "563c587ddea5041f106a3fcded7acafaf95e1f192e87c9c9b03a33fde860cafa"
+      },
+      "application": {
+        "status": "unknown",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
+        "evidence_complete": false,
+        "windows": [
+          {
+            "batch": null,
+            "phase": "submission",
+            "start_date": "2026-11-13",
+            "start_time": "08:00",
+            "end_date": "2026-12-15",
+            "end_time": "16:00"
+          }
+        ],
+        "alternatives": false,
+        "change": null,
+        "change_url": null
+      }
+    },
+    "775a468517db1b6975aac84a": {
+      "link": {
+        "status": "unverified",
+        "checked_at": null,
+        "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_13e4be8097e549d7ac7991b3d15f6a3a.html",
+        "http_status": null,
+        "reason": "not_checked",
+        "aliases": [
+          "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_13e4be8097e549d7ac7991b3d15f6a3a.html"
+        ],
+        "title_sha256": null
+      },
+      "application": null
+    },
+    "9b1a1ba8ec346ed19efedae8": {
+      "link": {
+        "status": "valid",
+        "checked_at": "2026-11-29T18:32:37.851811+08:00",
+        "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261126_6049761.html",
+        "http_status": 200,
+        "reason": "official_detail_title_matched",
+        "aliases": [
+          "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261126_6049761.html"
+        ],
+        "title_sha256": "878760e10ab7feef24e64d44976bb20cef502e95e25a9cff05374eb3bca8d347"
+      },
+      "application": null
+    },
+    "b0e984b6eaac8199637bfacf": {
+      "link": {
+        "status": "valid",
+        "checked_at": "2026-11-30T18:36:23.724491+08:00",
+        "url": "https://sthjt.jiangsu.gov.cn/art/2026/11/26/art_83843_11865922.html",
+        "http_status": 200,
+        "reason": "official_detail_title_matched",
+        "aliases": [
+          "https://sthjt.jiangsu.gov.cn/art/2026/11/26/art_83843_11865922.html"
+        ],
+        "title_sha256": "18e4f725e1051e43c2df36a340584bcf1bb68c664f64d9a5df1f1819b51b0ae0"
+      },
+      "application": null
+    },
+    "29b5b15975bbd257f5595d19": {
+      "link": {
+        "status": "valid",
+        "checked_at": "2026-11-30T18:33:49.870927+08:00",
+        "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261126_6049201.html",
+        "http_status": 200,
+        "reason": "official_detail_title_matched",
+        "aliases": [
+          "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261126_6049201.html"
+        ],
+        "title_sha256": "9445cfa0a2f26a17ba72932383766b16888f90d7639555521fc89e73845cb1d6"
+      },
+      "application": null
+    },
+    "f56b55374ab6889564dc5724": {
+      "link": {
+        "status": "valid",
+        "checked_at": "2026-11-30T18:34:20.225158+08:00",
+        "url": "https://www.jiangsu.gov.cn/art/2026/11/25/art_32648_11865560.html",
+        "http_status": 200,
+        "reason": "official_detail_title_matched",
+        "aliases": [
+          "https://www.jiangsu.gov.cn/art/2026/11/25/art_32648_11865560.html"
+        ],
+        "title_sha256": "31f826e28b32e2e1a12a6aa1a7e4aa29d5631a8fef7c1025f77efc3aa526f797"
+      },
+      "application": null
+    },
+    "5d793ab8ed07916ba34d21ed": {
+      "link": {
+        "status": "unverified",
+        "checked_at": null,
+        "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_ede2bf57fc5a444aa9204ee5bba10866.html",
+        "http_status": null,
+        "reason": "not_checked",
+        "aliases": [
+          "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_ede2bf57fc5a444aa9204ee5bba10866.html"
+        ],
+        "title_sha256": null
+      },
+      "application": null
+    },
     "a27c90f529d468bd0d73abb9": {
       "link": {
         "status": "valid",
@@ -20070,10 +20863,24 @@
       },
       "application": null
     },
+    "065103690b4a0d9ffba22d5e": {
+      "link": {
+        "status": "valid",
+        "checked_at": "2026-11-30T18:33:50.295794+08:00",
+        "url": "https://sthjj.nanjing.gov.cn/njshjbhj/202611/t20261126_6049096.html",
+        "http_status": 200,
+        "reason": "official_detail_title_matched",
+        "aliases": [
+          "https://sthjj.nanjing.gov.cn/njshjbhj/202611/t20261126_6049096.html"
+        ],
+        "title_sha256": "c4c9a3d840324bdb3e44b2b483647dc943d32654b6a8155455ce744b040aaab5"
+      },
+      "application": null
+    },
     "9266a64100d0b5808e3cbbad": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:37:47.941542+08:00",
+        "checked_at": "2026-11-30T18:36:49.170829+08:00",
         "url": "https://scjgj.jiangsu.gov.cn/art/2026/11/24/art_78963_11864097.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20084,10 +20891,24 @@
       },
       "application": null
     },
+    "6cb5e217e22fa802366f9460": {
+      "link": {
+        "status": "unverified",
+        "checked_at": null,
+        "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_8e4a09bcc87b4fc29b7e5ccc4d6512d3.html",
+        "http_status": null,
+        "reason": "not_checked",
+        "aliases": [
+          "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_8e4a09bcc87b4fc29b7e5ccc4d6512d3.html"
+        ],
+        "title_sha256": null
+      },
+      "application": null
+    },
     "ae62e82f8073b02f2e2557cc": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:00.054251+08:00",
+        "checked_at": "2026-11-27T18:32:46.845117+08:00",
         "url": "https://gxj.nanjing.gov.cn/jxzl/202611/t20261124_6047249.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20129,7 +20950,7 @@
     "28272ec918c599b95afc55de": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:37:52.371471+08:00",
+        "checked_at": "2026-11-30T18:36:52.628153+08:00",
         "url": "https://scjgj.jiangsu.gov.cn/art/2026/11/23/art_78968_11863733.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20143,7 +20964,7 @@
     "7f74245efc30a39bc4f3a201": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:52.171620+08:00",
+        "checked_at": "2026-11-30T18:36:25.791019+08:00",
         "url": "https://sthjt.jiangsu.gov.cn/art/2026/11/23/art_83844_11863628.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20154,7 +20975,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -20165,7 +20986,7 @@
     "82134d441bbb75503e898ec0": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:37:45.971616+08:00",
+        "checked_at": "2026-11-30T18:36:47.068694+08:00",
         "url": "https://safety.nanjing.gov.cn/tzgg/202611/t20261123_6046769.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20179,7 +21000,7 @@
     "cc3df872aa81d323922599db": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:45.094133+08:00",
+        "checked_at": "2026-11-30T18:33:06.744591+08:00",
         "url": "https://kxjst.jiangsu.gov.cn/art/2026/11/20/art_82540_11862836.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20190,7 +21011,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -20210,7 +21031,7 @@
     "fd3bdf008189857b640d706e": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:39:03.363454+08:00",
+        "checked_at": "2026-11-30T18:37:43.415484+08:00",
         "url": "https://yjglt.jiangsu.gov.cn/art/2026/11/20/art_81387_11862563.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20224,7 +21045,7 @@
     "90064cc9463af2ec939d0cec": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:37:59.103346+08:00",
+        "checked_at": "2026-11-30T18:36:56.402847+08:00",
         "url": "https://scjgj.jiangsu.gov.cn/art/2026/11/19/art_78968_11862363.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20266,7 +21087,7 @@
     "4e2c6abc9242b9907b9b5e92": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:50.424384+08:00",
+        "checked_at": "2026-11-30T18:33:12.421194+08:00",
         "url": "https://kxjst.jiangsu.gov.cn/art/2026/11/18/art_82540_11861595.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20277,7 +21098,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -20288,7 +21109,7 @@
     "f8b1adf2f27a5731563e6012": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:53.893887+08:00",
+        "checked_at": "2026-11-27T18:32:55.356391+08:00",
         "url": "https://kxjst.jiangsu.gov.cn/art/2026/11/18/art_82540_11861593.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20299,7 +21120,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -20310,7 +21131,7 @@
     "0847da0c60a168f60f455351": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:36.735831+08:00",
+        "checked_at": "2026-11-30T18:35:56.201749+08:00",
         "url": "http://www.jiangsu.gov.cn/art/2026/11/18/art_46144_11861540.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20324,7 +21145,7 @@
     "83d0ed825b8b0f4f2e622777": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-23T20:09:19.662977+08:00",
+        "checked_at": "2026-11-30T18:36:03.927106+08:00",
         "url": "http://www.jiangsu.gov.cn/art/2026/11/18/art_46144_11861527.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20352,7 +21173,7 @@
     "79c67317a3d67b3846587174": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-23T20:09:21.120852+08:00",
+        "checked_at": "2026-11-30T18:36:01.941552+08:00",
         "url": "http://www.jiangsu.gov.cn/art/2026/11/18/art_46144_11861456.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20380,7 +21201,7 @@
     "3d1bf415fa4a9af9392cdc2e": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-23T20:09:22.096998+08:00",
+        "checked_at": "2026-11-28T18:32:45.180964+08:00",
         "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_a11e683f156a4314a20423c0a9f9d682.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20391,7 +21212,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -20411,7 +21232,7 @@
     "f19e56fff6af3cd6a69ab038": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-23T20:09:21.835344+08:00",
+        "checked_at": "2026-11-30T18:36:02.894619+08:00",
         "url": "http://www.jiangsu.gov.cn/art/2026/11/17/art_46144_11861186.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20425,7 +21246,7 @@
     "bb225e6d6c44e0ff6eb88abe": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:32.426990+08:00",
+        "checked_at": "2026-11-30T18:35:53.349433+08:00",
         "url": "http://www.jiangsu.gov.cn/art/2026/11/17/art_46144_11861140.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20439,7 +21260,7 @@
     "c1a5842bbc113864c7260ddb": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:35.478373+08:00",
+        "checked_at": "2026-11-30T18:35:55.181174+08:00",
         "url": "http://www.jiangsu.gov.cn/art/2026/11/17/art_46144_11861125.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20453,7 +21274,7 @@
     "53e3342f58740253d676f86c": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:47.803323+08:00",
+        "checked_at": "2026-11-30T18:36:00.386197+08:00",
         "url": "http://www.jiangsu.gov.cn/art/2026/11/17/art_46144_11861106.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20481,7 +21302,7 @@
     "d00ab35e9bd57720b5b74fcc": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:33.736064+08:00",
+        "checked_at": "2026-11-30T18:35:54.160393+08:00",
         "url": "http://www.jiangsu.gov.cn/art/2026/11/17/art_46143_11860786.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20495,7 +21316,7 @@
     "c6e0ee06690df2aca780c9ae": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:02.883080+08:00",
+        "checked_at": "2026-11-29T18:32:49.511325+08:00",
         "url": "https://kxjst.jiangsu.gov.cn/art/2026/11/16/art_82540_11860556.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20506,18 +21327,9 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
-        "windows": [
-          {
-            "batch": null,
-            "phase": "online",
-            "start_date": "2026-11-13",
-            "start_time": "08:00",
-            "end_date": "2026-12-08",
-            "end_time": "16:00"
-          }
-        ],
+        "windows": [],
         "alternatives": false,
         "change": null,
         "change_url": null
@@ -20526,7 +21338,7 @@
     "3683188e8ecf281e47350a72": {
       "link": {
         "status": "unavailable",
-        "checked_at": "2026-11-24T18:38:00.241506+08:00",
+        "checked_at": "2026-11-30T18:36:58.183997+08:00",
         "url": "https://scjgj.jiangsu.gov.cn/art/2026/11/16/art_78968_11860533.html",
         "http_status": 404,
         "reason": "http_not_found",
@@ -20610,7 +21422,7 @@
     "1faf50a0a11bfc328f03e7d4": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:38:04.223363+08:00",
+        "checked_at": "2026-11-30T18:37:01.139626+08:00",
         "url": "https://scjgj.jiangsu.gov.cn/art/2026/11/13/art_78968_11859624.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20624,7 +21436,7 @@
     "d365e9f0d23cc7eb777eaa76": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:38:10.119244+08:00",
+        "checked_at": "2026-11-30T18:37:05.750482+08:00",
         "url": "https://scjgj.jiangsu.gov.cn/art/2026/11/13/art_78968_11859622.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20638,7 +21450,7 @@
     "7128a4d0b812e8c8b4939d48": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:33:43.651410+08:00",
+        "checked_at": "2026-11-30T18:34:05.785596+08:00",
         "url": "https://www.mee.gov.cn/zcwj/zcjd/202611/t20261113_1186564.shtml",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20652,7 +21464,7 @@
     "db502efdd92313cd0ba199a4": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:11.173495+08:00",
+        "checked_at": "2026-11-29T18:32:38.412006+08:00",
         "url": "https://kjj.nanjing.gov.cn/njskxjswyh/202611/t20261112_6038182.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20663,7 +21475,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -20683,7 +21495,7 @@
     "ef062aa11af0b7366bee77a6": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:37.625230+08:00",
+        "checked_at": "2026-11-29T18:32:36.511443+08:00",
         "url": "https://kjj.nanjing.gov.cn/njskxjswyh/202611/t20261112_6038169.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20694,7 +21506,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -20714,7 +21526,7 @@
     "36c80a5fcf5eae98d9dceaa8": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:33:33.231821+08:00",
+        "checked_at": "2026-11-30T18:33:54.180085+08:00",
         "url": "https://sthjj.nanjing.gov.cn/njshjbhj/202611/t20261112_6038109.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20728,7 +21540,7 @@
     "5ee87fce37bcbd66e905fdc5": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:59.205971+08:00",
+        "checked_at": "2026-11-29T18:32:47.564077+08:00",
         "url": "https://kjj.nanjing.gov.cn/njskxjswyh/202611/t20261112_6038336.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20739,7 +21551,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -20750,7 +21562,7 @@
     "b5d93e72bbbaee1a30f8cf15": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:37:34.259496+08:00",
+        "checked_at": "2026-11-30T18:36:36.996846+08:00",
         "url": "https://jshrss.jiangsu.gov.cn/art/2026/11/11/art_77281_11857249.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20806,7 +21618,7 @@
     "765f368257f2750f1e7926e6": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:12.257221+08:00",
+        "checked_at": "2026-11-29T18:33:03.396404+08:00",
         "url": "https://kxjst.jiangsu.gov.cn/art/2026/11/9/art_82540_11856661.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20817,7 +21629,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -20837,7 +21649,7 @@
     "309fcc770b84567bb1304e2d": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:16.279912+08:00",
+        "checked_at": "2026-11-29T18:32:55.103609+08:00",
         "url": "https://kxjst.jiangsu.gov.cn/art/2026/11/9/art_82540_11856657.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20848,7 +21660,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -20893,7 +21705,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -20904,7 +21716,7 @@
     "65c74d0810d6762208f787b7": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:13.591602+08:00",
+        "checked_at": "2026-11-26T18:32:50.455148+08:00",
         "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261106_6034186.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20915,27 +21727,13 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
         "change": null,
         "change_url": null
       }
-    },
-    "2630c1a264b0aae86ec51943": {
-      "link": {
-        "status": "valid",
-        "checked_at": "2026-11-24T18:37:20.390475+08:00",
-        "url": "https://jshrss.jiangsu.gov.cn/art/2026/11/6/art_77277_11855611.html",
-        "http_status": 200,
-        "reason": "official_detail_title_matched",
-        "aliases": [
-          "https://jshrss.jiangsu.gov.cn/art/2026/11/6/art_77277_11855611.html"
-        ],
-        "title_sha256": "d9ce66478e74e5452ff62e5fab5d59b45a57705d7eac9cbd817eecc2a5dede64"
-      },
-      "application": null
     },
     "e4a09dd1bbf724b80b5e7380": {
       "link": {
@@ -20968,7 +21766,7 @@
     "c16e92317392d926286b6941": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:19.659301+08:00",
+        "checked_at": "2026-11-25T18:32:58.585328+08:00",
         "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261105_6033318.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -20979,7 +21777,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21015,7 +21813,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21026,7 +21824,7 @@
     "ce340f69cb756c222c5ab16c": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:00.537697+08:00",
+        "checked_at": "2026-11-27T18:32:48.624477+08:00",
         "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261105_6033007.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21037,7 +21835,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21048,7 +21846,7 @@
     "f21c4db1caf63c660f6d7317": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:37:59.637380+08:00",
+        "checked_at": "2026-11-30T18:37:03.579265+08:00",
         "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261104_6032367.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21073,7 +21871,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21084,7 +21882,7 @@
     "6e146705a924459c05e14018": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:33:40.314777+08:00",
+        "checked_at": "2026-11-30T18:34:01.596176+08:00",
         "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202611/t20261113_1186576.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21112,7 +21910,7 @@
     "de6f85feaf0a9a339abd18f3": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:05.454678+08:00",
+        "checked_at": "2026-11-25T18:33:00.618471+08:00",
         "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261103_6031166.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21123,7 +21921,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21134,7 +21932,7 @@
     "54a97518d3955948e9f6449f": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:09.433917+08:00",
+        "checked_at": "2026-11-30T18:35:28.719768+08:00",
         "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202611/t20261117_6041628.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21148,7 +21946,7 @@
     "b35dbc5074bcbdf93d04e587": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-23T20:09:43.917292+08:00",
+        "checked_at": "2026-11-30T18:37:24.379543+08:00",
         "url": "https://scjgj.jiangsu.gov.cn/art/2026/11/2/art_78968_11853537.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21162,7 +21960,7 @@
     "10d238469163932b23122e0f": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:39.048996+08:00",
+        "checked_at": "2026-11-26T18:33:03.139525+08:00",
         "url": "https://kxjst.jiangsu.gov.cn/art/2026/11/2/art_82540_11853353.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21173,7 +21971,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21184,7 +21982,7 @@
     "cf299d8ae065ea533d72e487": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:37:31.877060+08:00",
+        "checked_at": "2026-11-30T18:36:40.955022+08:00",
         "url": "https://jshrss.jiangsu.gov.cn/art/2026/11/2/art_78504_11853131.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21198,7 +21996,7 @@
     "e838e3fa787313674402f05b": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:41.995531+08:00",
+        "checked_at": "2026-11-30T18:33:30.472582+08:00",
         "url": "https://kxjst.jiangsu.gov.cn/art/2026/10/31/art_82540_11852870.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21209,7 +22007,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21248,7 +22046,7 @@
     "c57659c3d55891dc4993c796": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:33:44.882460+08:00",
+        "checked_at": "2026-11-29T18:33:50.897112+08:00",
         "url": "https://www.mee.gov.cn/zcwj/zcjd/202610/t20261030_1184879.shtml",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21262,7 +22060,7 @@
     "e5c31ee5a6df59b07dfa8f01": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:33:29.352787+08:00",
+        "checked_at": "2026-11-28T18:33:19.355535+08:00",
         "url": "https://yjglt.jiangsu.gov.cn/art/2026/10/29/art_81388_11862568.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21276,7 +22074,7 @@
     "d75984475f9f0518898701b3": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:33:48.416450+08:00",
+        "checked_at": "2026-11-28T18:33:38.050424+08:00",
         "url": "https://www.mee.gov.cn/zcwj/zcjd/202610/t20261029_1184802.shtml",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21290,7 +22088,7 @@
     "0229c2319f7852d80a1b5220": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:34:03.987117+08:00",
+        "checked_at": "2026-11-27T18:34:10.336288+08:00",
         "url": "https://www.nanjing.gov.cn/zdgk/202611/t20261119_6043815.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21304,7 +22102,7 @@
     "8f93cb9ad7c1bd0254bff38e": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:33:46.377595+08:00",
+        "checked_at": "2026-11-27T18:33:55.714405+08:00",
         "url": "https://www.mee.gov.cn/zcwj/zcjd/202610/t20261028_1184765.shtml",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21318,7 +22116,7 @@
     "64ea443e1c610a28664a88a7": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:59.535037+08:00",
+        "checked_at": "2026-11-26T18:33:13.465222+08:00",
         "url": "https://kxjst.jiangsu.gov.cn/art/2026/10/27/art_82540_11849553.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21329,7 +22127,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21340,7 +22138,7 @@
     "ea0b955e1e9fefd5b7c252d2": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:12.813211+08:00",
+        "checked_at": "2026-11-26T18:35:18.150731+08:00",
         "url": "https://www.njqxq.gov.cn/qxqrmzf/202611/t20261103_6031582.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21368,7 +22166,7 @@
     "5a62cc93b7d85e90b280e4a2": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:23.124872+08:00",
+        "checked_at": "2026-11-25T18:33:02.559988+08:00",
         "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202610/t20261027_6026196.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21379,7 +22177,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21387,10 +22185,24 @@
         "change_url": null
       }
     },
+    "9a07318eb271002a1a2e84fd": {
+      "link": {
+        "status": "valid",
+        "checked_at": "2026-11-26T18:34:23.459423+08:00",
+        "url": "https://www.nanjing.gov.cn/zdgk/202611/t20261124_6047291.html",
+        "http_status": 200,
+        "reason": "official_detail_title_matched",
+        "aliases": [
+          "https://www.nanjing.gov.cn/zdgk/202611/t20261124_6047291.html"
+        ],
+        "title_sha256": "c963d976801cfc671bec1fb835254fcb6d777845e54a96a02b952f6834edb0d4"
+      },
+      "application": null
+    },
     "1405d4f1df0e78811c890a4c": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:35:24.341039+08:00",
+        "checked_at": "2026-11-25T18:33:11.529980+08:00",
         "url": "https://gxj.nanjing.gov.cn/njsjjhxxhwyh/202610/t20261026_6025854.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21415,7 +22227,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -21435,7 +22247,7 @@
     "fc3370ed139ce95687bbf827": {
       "link": {
         "status": "valid",
-        "checked_at": "2026-11-24T18:36:44.726874+08:00",
+        "checked_at": "2026-11-25T18:37:08.350240+08:00",
         "url": "https://yjglt.jiangsu.gov.cn/art/2026/10/26/art_3154_11848144.html",
         "http_status": 200,
         "reason": "official_detail_title_matched",
@@ -21474,7 +22286,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -21561,7 +22373,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21611,7 +22423,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21885,7 +22697,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21907,7 +22719,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21929,7 +22741,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -21979,7 +22791,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -22197,7 +23009,7 @@
       },
       "application": {
         "status": "closed",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -22228,7 +23040,7 @@
       },
       "application": {
         "status": "closed",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -22413,7 +23225,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -22477,7 +23289,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -22541,7 +23353,7 @@
       },
       "application": {
         "status": "closed",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -22712,7 +23524,7 @@
       },
       "application": {
         "status": "closed",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -22743,7 +23555,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -22765,7 +23577,7 @@
       },
       "application": {
         "status": "closed",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -22838,7 +23650,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -22913,7 +23725,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23173,7 +23985,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23209,7 +24021,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23245,7 +24057,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23295,7 +24107,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23359,7 +24171,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23381,7 +24193,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23473,7 +24285,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23565,7 +24377,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23587,7 +24399,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23637,7 +24449,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23673,7 +24485,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23723,7 +24535,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23745,7 +24557,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23767,7 +24579,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -23915,7 +24727,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -24049,7 +24861,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -24085,7 +24897,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -24121,7 +24933,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -24208,7 +25020,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -24328,7 +25140,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -24350,7 +25162,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -24535,7 +25347,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -24697,7 +25509,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -24747,7 +25559,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -24839,7 +25651,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -24917,7 +25729,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -24939,7 +25751,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -25045,7 +25857,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -25263,7 +26075,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -25439,7 +26251,7 @@
       },
       "application": {
         "status": "closed",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -25470,7 +26282,7 @@
       },
       "application": {
         "status": "closed",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -25515,7 +26327,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -25663,7 +26475,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -25811,7 +26623,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -25954,7 +26766,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -26032,7 +26844,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -26236,7 +27048,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -26258,7 +27070,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -26317,7 +27129,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -26418,7 +27230,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -26454,7 +27266,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -26546,7 +27358,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -26764,7 +27576,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -26786,7 +27598,7 @@
       },
       "application": {
         "status": "closed",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": true,
         "windows": [
           {
@@ -26887,7 +27699,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -27133,7 +27945,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -27155,7 +27967,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -27261,7 +28073,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -27824,7 +28636,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -27888,7 +28700,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -27924,7 +28736,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -28128,7 +28940,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -28668,7 +29480,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -29320,7 +30132,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -29776,7 +30588,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -31030,7 +31842,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [
           {
@@ -31159,7 +31971,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -31265,7 +32077,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -31525,7 +32337,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -31981,7 +32793,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -32647,7 +33459,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -33355,7 +34167,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -33965,7 +34777,7 @@
       },
       "application": {
         "status": "unknown",
-        "evaluated_at": "2026-11-24T18:39:37.085338+08:00",
+        "evaluated_at": "2026-11-30T18:39:15+08:00",
         "evidence_complete": false,
         "windows": [],
         "alternatives": false,
@@ -34600,6 +35412,20 @@
           "https://gxt.jiangsu.gov.cn/art/2008/11/26/art_64776_10089215.html"
         ],
         "title_sha256": "ca5dbb8e5afc88e342a79addb83e405c84aef20948be7ffc33bf7e7c719769ec"
+      },
+      "application": null
+    },
+    "6e1515598630d4a82a554747": {
+      "link": {
+        "status": "valid",
+        "checked_at": "2026-11-30T18:36:33.478766+08:00",
+        "url": "https://jshrss.jiangsu.gov.cn/art/2026/11/6/art_77277_11855611.html",
+        "http_status": 200,
+        "reason": "official_detail_title_matched",
+        "aliases": [
+          "https://jshrss.jiangsu.gov.cn/art/2026/11/6/art_77277_11855611.html"
+        ],
+        "title_sha256": "d9ce66478e74e5452ff62e5fab5d59b45a57705d7eac9cbd817eecc2a5dede64"
       },
       "application": null
     }

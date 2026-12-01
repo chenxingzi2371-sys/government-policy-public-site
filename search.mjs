@@ -11,10 +11,10 @@ export function query(data,filter){const {start,end,q='',level='all',sector='all
  const sourceIds=new Set(sources.map(s=>s.id));
  const matchesType=n=>type==='all'||n.type===type;
  const matchesSearch=n=>!q||[n.title,n.publisher,LEVELS[n.level],SECTORS[n.sector]].some(v=>String(v||'').toLowerCase().includes(q.toLowerCase()));
- const unknown=unknownNotices(data).filter(n=>withinUndatedRetention(n,data,filter.retention_day||beijingDay()));
+ const unknown=[...new Map([...(data.undated_announcements||[]),...data.announcements.filter(n=>!verifiedDay(n))].map(n=>[n.id,n])).values()];
  const unresolved=new Set(unknown.flatMap(n=>n.source_ids));
  const undated=unknown.filter(n=>n.source_ids.some(id=>sourceIds.has(id))&&(level==='all'||n.level===level)&&(sector==='all'||n.sector===sector)&&matchesType(n)&&matchesSearch(n));
- const base=data.announcements.filter(n=>(!filter.retention_day||withinRetention(n,filter.retention_day))&&verifiedDay(n)&&n.public_date>=start&&n.public_date<=end&&n.source_ids.some(id=>sourceIds.has(id))&&(level==='all'||n.level===level)&&(sector==='all'||n.sector===sector));
+ const base=data.announcements.filter(n=>verifiedDay(n)&&n.public_date>=start&&n.public_date<=end&&n.source_ids.some(id=>sourceIds.has(id))&&(level==='all'||n.level===level)&&(sector==='all'||n.sector===sector));
  const items=base.filter(n=>matchesType(n)&&matchesSearch(n));
  const websites=[...new Set(sources.map(s=>s.website))];
  const stats={checked:0,updated:0,items:items.length,empty:0,abnormal:0,not_found:0,metadata_pending:undated.length,columns:sources.length,configured:websites.length,column_checked:0,column_updated:0,column_empty:0,column_abnormal:0};
@@ -77,7 +77,7 @@ export function projectStatus(n,review,now=new Date()){
 export function linkStatusLabel(review){return {unavailable:'官方原文链接暂不可用',restricted:'官方原文访问受限',temporary_error:'官方原文暂时无法访问',content_unconfirmed:'官方页面对应关系待确认',unverified:'官方链接尚未复核',unsafe_redirect:'官方原文跳转尚未核实'}[review?.link?.status]||'';}
 export function openArchive(data,filter,now=new Date()){
  const shown=new Set(query(data,filter).items.map(n=>n.id));
- return data.announcements.filter(n=>(!filter.retention_day||withinRetention(n,filter.retention_day))&&n.type==='project'&&verifiedDay(n)&&!shown.has(n.id)&&(filter.type||'all')!=='policy'
+ return data.announcements.filter(n=>n.type==='project'&&verifiedDay(n)&&!shown.has(n.id)&&(filter.type||'all')!=='policy'
   &&(filter.level==='all'||!filter.level||n.level===filter.level)&&(filter.sector==='all'||!filter.sector||n.sector===filter.sector)
   &&(!filter.q||[n.title,n.publisher,LEVELS[n.level],SECTORS[n.sector]].some(v=>String(v||'').toLowerCase().includes(filter.q.toLowerCase())))
   &&projectStatus(n,data.announcement_reviews?.[n.id],now)==='open'
@@ -95,38 +95,3 @@ export function enterpriseDeadlineLines(n,review){
 
 // Group names are navigation labels; they never replace the actual issuer.
 export function displayPublisher(n){return n.level==='qixia'&&(!n.publisher||/未明确|未知|待确认|统一公开|分流/.test(n.publisher))?'发布机构待确认':n.publisher;}
-
-// The website may stay open over a weekend: visibility expires without a crawler.
-export function withinRetention(n,day){if(!verifiedDay(n))return false;const d=new Date(day+'T12:00:00Z');d.setUTCDate(d.getUTCDate()-29);return d.toISOString().slice(0,10)<=n.public_date&&n.public_date<=day;}
-
-// Backend provides only the final visible Beijing day, never a publication clock.
-export function withinUndatedRetention(n,data,day=beijingDay()){
- const expiry=data.undated_expiry?.[n.id];
- if(!verifiedDay({public_date:expiry})||!verifiedDay({public_date:day})||!/(Z|[+-]\d{2}:\d{2})$/.test(data.last_success_at||''))return false;
- let captured;try{captured=beijingDay(new Date(data.last_success_at));}catch{return false;}
- const max=new Date(captured+'T12:00:00Z');max.setUTCDate(max.getUTCDate()+29);
- return captured<=day&&captured<=expiry&&expiry<=max.toISOString().slice(0,10)&&day<=expiry;
-}
-function unknownNotices(data){return [...new Map([...(data.undated_announcements||[]),...data.announcements.filter(n=>!verifiedDay(n))].map(n=>[n.id,n])).values()];}
-export function prunePublicData(data,day=beijingDay()){
- if(!data||![1,2,3].includes(data.schema_version)||!Array.isArray(data.sources)||!Array.isArray(data.announcements))throw Error('数据格式异常');
- const announcements=data.announcements.filter(n=>withinRetention(n,day));
- const undated_announcements=unknownNotices(data).filter(n=>withinUndatedRetention(n,data,day));
- const ids=new Set([...announcements,...undated_announcements].map(n=>n.id));
- const clean={...data,announcements,undated_announcements,undated_expiry:Object.fromEntries(undated_announcements.map(n=>[n.id,data.undated_expiry[n.id]]))};
- if(data.announcement_reviews)clean.announcement_reviews=Object.fromEntries(Object.entries(data.announcement_reviews).filter(([id])=>ids.has(id)));
- return clean;
-}
-export const PUBLIC_CACHE_KEY='public-policy-cache-v1';
-export function storePublicCache(storage,data,day=beijingDay()){
- const clean=prunePublicData(data,day);
- try{storage.setItem(PUBLIC_CACHE_KEY,JSON.stringify({cache_version:2,data:clean}));}catch{}
- return clean;
-}
-export function restorePublicCache(storage,day=beijingDay()){
- const raw=JSON.parse(storage.getItem(PUBLIC_CACHE_KEY));
- // Legacy raw datasets have no trustworthy unknown-date lifetime unless the
- // backend expiry proof is present. Never use cache age or fetch time instead.
- const data=raw?.cache_version===2?raw.data:raw;
- return storePublicCache(storage,data,day);
-}
