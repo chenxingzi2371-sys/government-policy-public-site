@@ -14,7 +14,7 @@ export function query(data,filter){const {start,end,q='',level='all',sector='all
  const unknown=[...new Map([...(data.undated_announcements||[]),...data.announcements.filter(n=>!verifiedDay(n))].map(n=>[n.id,n])).values()];
  const unresolved=new Set(unknown.flatMap(n=>n.source_ids));
  const undated=unknown.filter(n=>n.source_ids.some(id=>sourceIds.has(id))&&(level==='all'||n.level===level)&&(sector==='all'||n.sector===sector)&&matchesType(n)&&matchesSearch(n));
- const base=data.announcements.filter(n=>verifiedDay(n)&&n.public_date>=start&&n.public_date<=end&&n.source_ids.some(id=>sourceIds.has(id))&&(level==='all'||n.level===level)&&(sector==='all'||n.sector===sector));
+ const base=data.announcements.filter(n=>(!filter.retention_day||withinRetention(n,filter.retention_day))&&verifiedDay(n)&&n.public_date>=start&&n.public_date<=end&&n.source_ids.some(id=>sourceIds.has(id))&&(level==='all'||n.level===level)&&(sector==='all'||n.sector===sector));
  const items=base.filter(n=>matchesType(n)&&matchesSearch(n));
  const websites=[...new Set(sources.map(s=>s.website))];
  const stats={checked:0,updated:0,items:items.length,empty:0,abnormal:0,not_found:0,metadata_pending:undated.length,columns:sources.length,configured:websites.length,column_checked:0,column_updated:0,column_empty:0,column_abnormal:0};
@@ -77,7 +77,7 @@ export function projectStatus(n,review,now=new Date()){
 export function linkStatusLabel(review){return {unavailable:'官方原文链接暂不可用',restricted:'官方原文访问受限',temporary_error:'官方原文暂时无法访问',content_unconfirmed:'官方页面对应关系待确认',unverified:'官方链接尚未复核',unsafe_redirect:'官方原文跳转尚未核实'}[review?.link?.status]||'';}
 export function openArchive(data,filter,now=new Date()){
  const shown=new Set(query(data,filter).items.map(n=>n.id));
- return data.announcements.filter(n=>n.type==='project'&&verifiedDay(n)&&!shown.has(n.id)&&(filter.type||'all')!=='policy'
+ return data.announcements.filter(n=>(!filter.retention_day||withinRetention(n,filter.retention_day))&&n.type==='project'&&verifiedDay(n)&&!shown.has(n.id)&&(filter.type||'all')!=='policy'
   &&(filter.level==='all'||!filter.level||n.level===filter.level)&&(filter.sector==='all'||!filter.sector||n.sector===filter.sector)
   &&(!filter.q||[n.title,n.publisher,LEVELS[n.level],SECTORS[n.sector]].some(v=>String(v||'').toLowerCase().includes(filter.q.toLowerCase())))
   &&projectStatus(n,data.announcement_reviews?.[n.id],now)==='open'
@@ -95,3 +95,6 @@ export function enterpriseDeadlineLines(n,review){
 
 // Group names are navigation labels; they never replace the actual issuer.
 export function displayPublisher(n){return n.level==='qixia'&&(!n.publisher||/未明确|未知|待确认|统一公开|分流/.test(n.publisher))?'发布机构待确认':n.publisher;}
+
+// The website may stay open over a weekend: visibility expires without a crawler.
+export function withinRetention(n,day){if(!verifiedDay(n))return false;const d=new Date(day+'T12:00:00Z');d.setUTCDate(d.getUTCDate()-29);return d.toISOString().slice(0,10)<=n.public_date&&n.public_date<=day;}

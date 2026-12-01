@@ -25,15 +25,24 @@ jobs:
           cp data/public.json data/status.json _site/data/
           if [ -f previews/catalogue/data/public.json ]; then
             mkdir -p _site/previews/catalogue/data
-            cp previews/catalogue/index.html previews/catalogue/style.css previews/catalogue/app.js previews/catalogue/search.mjs previews/catalogue/.nojekyll _site/previews/catalogue/
-            cp previews/catalogue/data/public.json previews/catalogue/data/status.json _site/previews/catalogue/data/
+            cp index.html style.css app.js search.mjs .nojekyll _site/previews/catalogue/
+            cp data/public.json data/status.json _site/previews/catalogue/data/
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
+        id: package
         with:
+          name: github-pages
           path: _site
+          retention-days: 1
+      - name: Verify exact uploaded artifact before deployment
+        env:
+          EXPECTED_ARTIFACT_ID: ${{ steps.package.outputs.artifact_id }}
+        run: python .github/scripts/verify-pages-artifact.py
       - uses: actions/deploy-pages@v4
         id: deployment
+        with:
+          artifact_name: github-pages
       - name: Verify anonymous HTTPS page and data
         env:
           SITE_URL: ${{ steps.deployment.outputs.page_url }}
@@ -56,14 +65,16 @@ jobs:
       - name: Verify new catalogue preview anonymously
         env:
           SITE_URL: ${{ steps.deployment.outputs.page_url }}previews/catalogue/
-          SITE_DATA_FILE: previews/catalogue/data/public.json
-          SITE_SEARCH_MODULE: ../../previews/catalogue/search.mjs
+          SITE_DATA_FILE: data/public.json
+          SITE_SEARCH_MODULE: ../../search.mjs
           SITE_RESULTS_DIR: live-verification-preview
         run: node .github/scripts/verify-live.mjs
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: failure()
+        continue-on-error: true
         with:
           name: anonymous-live-site-verification
+          retention-days: 1
           path: |
             live-verification/
             live-verification-preview/
