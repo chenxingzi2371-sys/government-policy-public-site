@@ -74,7 +74,7 @@ jobs:
         continue-on-error: true
         with:
           name: anonymous-live-site-verification
-          retention-days: 1
+          retention-days: 3
           path: |
             live-verification/
             live-verification-preview/
